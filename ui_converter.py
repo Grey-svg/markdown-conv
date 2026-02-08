@@ -23,7 +23,7 @@ class Ui_ConverterApp(object):
     def setupUi(self, ConverterApp):
         if not ConverterApp.objectName():
             ConverterApp.setObjectName(u"ConverterApp")
-        ConverterApp.resize(900, 496)
+        ConverterApp.resize(738, 496)
         ConverterApp.setStyleSheet(u"QWidget{\n"
 "	background-color: #111111;\n"
 "	color: #ffffff;\n"
@@ -124,6 +124,16 @@ class Ui_ConverterApp(object):
 
         self.fileButtonsLayout = QHBoxLayout()
         self.fileButtonsLayout.setObjectName(u"fileButtonsLayout")
+        self.savePdfButton = QPushButton(ConverterApp)
+        self.savePdfButton.setObjectName(u"savePdfButton")
+
+        self.fileButtonsLayout.addWidget(self.savePdfButton)
+
+        self.saveHtmlButton = QPushButton(ConverterApp)
+        self.saveHtmlButton.setObjectName(u"saveHtmlButton")
+
+        self.fileButtonsLayout.addWidget(self.saveHtmlButton)
+
         self.loadFileButton = QPushButton(ConverterApp)
         self.loadFileButton.setObjectName(u"loadFileButton")
 
@@ -160,6 +170,8 @@ class Ui_ConverterApp(object):
         self.pdfToMdButton.setProperty(u"class", QCoreApplication.translate("ConverterApp", u"convert", None))
         self.pdfToHtmlButton.setText(QCoreApplication.translate("ConverterApp", u"PDF \u2192 HTML", None))
         self.pdfToHtmlButton.setProperty(u"class", QCoreApplication.translate("ConverterApp", u"convert", None))
+        self.savePdfButton.setText(QCoreApplication.translate("ConverterApp", u"Save as PDF", None))
+        self.saveHtmlButton.setText(QCoreApplication.translate("ConverterApp", u"Save as Html", None))
         self.loadFileButton.setText(QCoreApplication.translate("ConverterApp", u"Load File", None))
         self.loadFileButton.setProperty(u"class", QCoreApplication.translate("ConverterApp", u"func", None))
         self.clearButton.setText(QCoreApplication.translate("ConverterApp", u"Clear All", None))

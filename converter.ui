@@ -6,7 +6,7 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>900</width>
+    <width>738</width>
     <height>496</height>
    </rect>
   </property>
@@ -145,6 +145,20 @@ QPushButton[class = &quot;func&quot;]{
    </item>
    <item>
     <layout class="QHBoxLayout" name="fileButtonsLayout">
+     <item>
+      <widget class="QPushButton" name="savePdfButton">
+       <property name="text">
+        <string>Save as PDF</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="saveHtmlButton">
+       <property name="text">
+        <string>Save as Html</string>
+       </property>
+      </widget>
+     </item>
      <item>
       <widget class="QPushButton" name="loadFileButton">
        <property name="text">
